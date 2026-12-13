@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoupFranc – Privacy Policy / Règles de confidentialité</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2333;--muted:#5d6577;--accent:#16a34a;--accent2:#0ea5e9}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(120deg,var(--accent),var(--accent2));color:#fff;padding:22px 16px 16px;text-align:center}
+header .brand{font-size:1.7rem;font-weight:800;letter-spacing:.5px}
+header .sub{opacity:.9;font-size:.95rem}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.lang{color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:5px 13px;font-size:.9rem}
+.lang.on{background:#fff;color:var(--accent);font-weight:700}
+main{max-width:760px;margin:0 auto;padding:16px}
+.pol{background:var(--card);border-radius:16px;padding:20px 20px 8px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+h1{font-size:1.45rem;margin:0 0 4px}
+h2{font-size:1.1rem;margin:22px 0 6px;color:var(--accent)}
+.upd{color:var(--muted);font-size:.9rem;margin-top:0}
+ul{padding-left:20px} li{margin:6px 0}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:10px 16px 28px}
+.js .pol{display:none} .js .pol.on{display:block}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">CoupFranc</div>
+<div class="sub">Privacy Policy · Règles de confidentialité</div>
+<nav><a class="lang" href="#en" data-l="en" hreflang="en">English</a><a class="lang" href="#fr" data-l="fr" hreflang="fr">Français</a><a class="lang" href="#de" data-l="de" hreflang="de">Deutsch</a><a class="lang" href="#es" data-l="es" hreflang="es">Español</a><a class="lang" href="#it" data-l="it" hreflang="it">Italiano</a><a class="lang" href="#nl" data-l="nl" hreflang="nl">Nederlands</a></nav>
+</header>
+<main>
+<section id="en" lang="en" class="pol">
+<h1>CoupFranc Privacy Policy</h1>
+<p class="upd">Last updated: December 13, 2026</p>
+<p>CoupFranc is an Android app (fr.julien.coupfranc) that helps you create sales listings for trading cards from a photo and send them to Whatnot. It is developed by Julien, an independent developer. This page explains in plain words what information the app uses, where it goes, and how to delete it.</p>
+<h2>In short</h2>
+<ul><li>No CoupFranc account and no CoupFranc server: the developer never receives, sees or stores any of your data.</li><li>Your listings, photos and settings stay on your phone.</li><li>Information is only sent to other services (Whatnot, ImgBB, eBay, Anthropic) when you use the related feature, with your own keys.</li><li>No ads, no analytics, no selling of data.</li></ul>
+<h2>What is stored on your phone</h2>
+<ul><li>Your listings: title, description, price, quantity, condition, storage location, notes, and photos of the cards.</li><li>Your sales and statistics retrieved from your Whatnot account: amounts, dates and titles of sold items. No buyer name or address is stored.</li><li>Your settings (language, currency, default values, templates).</li><li>Your access keys (Whatnot, ImgBB, eBay, Anthropic), encrypted with a key protected by the phone (Android Keystore). They are only ever sent to the service they belong to.</li></ul>
+<p>This data is kept in the app&#x27;s private storage. Android&#x27;s automatic backup is turned off for CoupFranc, so nothing is copied to a cloud unless you ask for it.</p>
+<h2>Camera and photos</h2>
+<p>The camera is only used when you tap the button to photograph a card. You can also pick an image from your gallery: only the chosen image is read. Automatic cropping uses the Google Play services document scanner, which runs on the phone.</p>
+<p>By default, the text on the card (player, number, set…) is read directly on the phone with Google ML Kit, without sending the photo over the Internet.</p>
+<h2>What is sent to other services, and when</h2>
+<ul><li>Whatnot (sales platform): when you send a listing, the app transmits its title, description, price, quantity, category and photo links to your seller account. It also reads your products and orders for syncing and statistics. This data is subject to Whatnot&#x27;s privacy policy.</li><li>ImgBB (image hosting): to attach photos to a Whatnot listing, the photos are uploaded to your ImgBB account, which creates a public link. Anyone with the link can see the photo. Images stay on ImgBB until you delete them from your ImgBB account.</li><li>eBay: to suggest a price, the app only sends search words to eBay (for example the player&#x27;s name, the set and the card number). No photo or personal information is sent.</li><li>Anthropic (Claude), optional: only if you choose “With Claude” reading and enter your own key, the card photo is sent to Anthropic to read its text. Otherwise nothing is sent to Anthropic.</li><li>Google: text reading (ML Kit) and the document scanner run on the phone. Google may collect anonymous technical information about how these components work, under its own policies.</li></ul>
+<p>All communication uses encrypted connections (HTTPS).</p>
+<h2>Sharing, export and backup</h2>
+<p>When you use “Share”, you choose the app that receives the listing. When you export (CSV file) or back up your listings, the file is saved where you choose (phone, Google Drive…). CoupFranc does not send it anywhere else.</p>
+<h2>Notifications and lock</h2>
+<ul><li>Reminders are notifications created on the phone. No server sends you messages.</li><li>The optional fingerprint, face or PIN lock is handled by Android. CoupFranc never receives your fingerprint, face or PIN: it only learns whether unlocking succeeded.</li></ul>
+<h2>Retention and deletion</h2>
+<ul><li>You can delete a listing or a key at any time in the app.</li><li>Uninstalling CoupFranc, or using “Clear data” in Android settings, erases everything the app stored on the phone.</li><li>Data already sent to Whatnot, ImgBB, eBay or Anthropic can be deleted from your account with those services, under their own rules.</li><li>Since the developer holds none of your data, there is nothing to keep or delete on the developer&#x27;s side.</li></ul>
+<h2>Children</h2>
+<p>CoupFranc is meant for adult sellers (Whatnot requires sellers to be at least 18). The app is not directed at children and does not knowingly collect data about them.</p>
+<h2>Your rights</h2>
+<p>You keep full control of your data on the phone. For data entrusted to Whatnot, ImgBB, eBay or Anthropic, you can exercise your rights (access, correction, deletion) directly with those services. For any question about this page, contact the developer.</p>
+<h2>Changes</h2>
+<p>If the app changes how it uses your data, this page will be updated and its date changed.</p>
+<h2>Contact</h2>
+<p>Julien, developer of CoupFranc: <a href="mailto:j.soulery@gmail.com">j.soulery@gmail.com</a></p>
+</section>
+<section id="fr" lang="fr" class="pol">
+<h1>Règles de confidentialité de CoupFranc</h1>
+<p class="upd">Dernière mise à jour : 13 décembre 2026</p>
+<p>CoupFranc est une application Android (fr.julien.coupfranc) qui aide à créer des annonces de vente de cartes à collectionner à partir d&#x27;une photo, puis à les envoyer sur Whatnot. Elle est développée par Julien, un développeur indépendant. Cette page explique simplement quelles informations l&#x27;application utilise, où elles vont, et comment les effacer.</p>
+<h2>En bref</h2>
+<ul><li>Pas de compte CoupFranc à créer, et pas de serveur CoupFranc : le développeur ne reçoit, ne voit et ne stocke aucune de vos données.</li><li>Vos annonces, photos et réglages restent sur votre téléphone.</li><li>Des informations ne partent vers d&#x27;autres services (Whatnot, ImgBB, eBay, Anthropic) que lorsque vous utilisez la fonction concernée, avec vos propres clés.</li><li>Aucune publicité, aucun outil de mesure d&#x27;audience, aucune revente de données.</li></ul>
+<h2>Ce qui est enregistré sur votre téléphone</h2>
+<ul><li>Vos annonces : titre, description, prix, quantité, état, emplacement de rangement, notes, et les photos des cartes.</li><li>Vos ventes et statistiques récupérées depuis votre compte Whatnot : montants, dates et titres des articles vendus. Aucun nom ni adresse d&#x27;acheteur n&#x27;est enregistré.</li><li>Vos réglages (langue, monnaie, valeurs par défaut, modèles).</li><li>Vos clés d&#x27;accès (Whatnot, ImgBB, eBay, Anthropic), chiffrées avec une clé protégée par le téléphone (Android Keystore). Elles ne sont jamais envoyées ailleurs qu&#x27;au service auquel elles appartiennent.</li></ul>
+<p>Ces données sont stockées dans l&#x27;espace privé de l&#x27;application. La sauvegarde automatique d&#x27;Android est désactivée pour CoupFranc : elles ne sont pas copiées dans un cloud sans que vous le demandiez.</p>
+<h2>Appareil photo et photos</h2>
+<p>L&#x27;appareil photo n&#x27;est utilisé que lorsque vous appuyez sur le bouton pour prendre une carte en photo. Vous pouvez aussi choisir une image dans votre galerie : seule l&#x27;image choisie est lue. Le recadrage automatique utilise le scanner de documents des services Google Play, qui fonctionne sur le téléphone.</p>
+<p>Par défaut, le texte de la carte (joueur, numéro, collection…) est lu directement sur le téléphone grâce à Google ML Kit, sans envoyer la photo sur Internet.</p>
+<h2>Ce qui est envoyé à d&#x27;autres services, et quand</h2>
+<ul><li>Whatnot (plateforme de vente) : quand vous envoyez une annonce, l&#x27;application transmet son titre, sa description, son prix, sa quantité, sa catégorie et les liens de ses photos à votre compte vendeur. Elle lit aussi vos produits et vos commandes pour la synchronisation et les statistiques. Ces données sont soumises aux règles de confidentialité de Whatnot.</li><li>ImgBB (hébergement d&#x27;images) : pour joindre des photos à une annonce Whatnot, les photos sont envoyées sur votre compte ImgBB, qui crée un lien public. Toute personne qui a ce lien peut voir la photo. Les images restent chez ImgBB tant que vous ne les supprimez pas depuis votre compte ImgBB.</li><li>eBay : pour proposer un prix, l&#x27;application envoie à eBay uniquement des mots de recherche (par exemple le nom du joueur, la collection et le numéro de la carte). Aucune photo ni information personnelle n&#x27;est envoyée.</li><li>Anthropic (Claude) — facultatif : seulement si vous choisissez la lecture « Avec Claude » et saisissez votre propre clé, la photo de la carte est envoyée à Anthropic pour en lire le texte. Sans ce choix, rien n&#x27;est envoyé à Anthropic.</li><li>Google : la lecture de texte (ML Kit) et le scanner de documents fonctionnent sur le téléphone. Google peut collecter des informations techniques anonymes sur le fonctionnement de ces composants, selon ses propres règles.</li></ul>
+<p>Toutes les communications passent par des connexions chiffrées (HTTPS).</p>
+<h2>Partage, export et sauvegarde</h2>
+<p>Quand vous utilisez « Partager », vous choisissez vous-même l&#x27;application qui reçoit l&#x27;annonce. Quand vous exportez (fichier CSV) ou sauvegardez vos annonces, le fichier est enregistré à l&#x27;endroit que vous choisissez (téléphone, Google Drive…). CoupFranc ne l&#x27;envoie nulle part ailleurs.</p>
+<h2>Notifications et verrouillage</h2>
+<ul><li>Les rappels sont des notifications créées sur le téléphone. Aucun serveur ne vous envoie de messages.</li><li>Le verrouillage par empreinte, visage ou code (facultatif) est géré par Android. CoupFranc ne reçoit jamais votre empreinte, votre visage ni votre code : il apprend seulement si le déverrouillage a réussi.</li></ul>
+<h2>Durée de conservation et suppression</h2>
+<ul><li>Vous pouvez supprimer une annonce ou une clé à tout moment dans l&#x27;application.</li><li>Désinstaller CoupFranc, ou utiliser « Effacer les données » dans les paramètres Android, efface tout ce que l&#x27;application a enregistré sur le téléphone.</li><li>Les données déjà envoyées à Whatnot, ImgBB, eBay ou Anthropic se suppriment depuis votre compte chez ces services, selon leurs propres règles.</li><li>Comme le développeur ne détient aucune de vos données, il n&#x27;a rien à conserver ni à effacer de son côté.</li></ul>
+<h2>Enfants</h2>
+<p>CoupFranc s&#x27;adresse aux vendeurs adultes (Whatnot exige d&#x27;avoir au moins 18 ans pour vendre). L&#x27;application n&#x27;est pas destinée aux enfants et ne collecte sciemment aucune donnée les concernant.</p>
+<h2>Vos droits</h2>
+<p>Vous gardez le contrôle total de vos données sur le téléphone. Pour les données confiées à Whatnot, ImgBB, eBay ou Anthropic, vous pouvez exercer vos droits (accès, rectification, suppression) directement auprès de ces services. Pour toute question sur cette page, écrivez au développeur.</p>
+<h2>Modifications</h2>
+<p>Si l&#x27;application change sa façon d&#x27;utiliser vos données, cette page sera mise à jour et sa date modifiée.</p>
+<h2>Contact</h2>
+<p>Julien, développeur de CoupFranc : <a href="mailto:j.soulery@gmail.com">j.soulery@gmail.com</a></p>
+</section>
+<section id="de" lang="de" class="pol">
+<h1>Datenschutzerklärung von CoupFranc</h1>
+<p class="upd">Zuletzt aktualisiert: 13. Dezember 2026</p>
+<p>CoupFranc ist eine Android-App (fr.julien.coupfranc), mit der du aus einem Foto Verkaufsangebote für Sammelkarten erstellst und sie an Whatnot sendest. Sie wird von Julien, einem unabhängigen Entwickler, entwickelt. Diese Seite erklärt einfach, welche Informationen die App nutzt, wohin sie gehen und wie du sie löschst.</p>
+<h2>Kurz gesagt</h2>
+<ul><li>Kein CoupFranc-Konto und kein CoupFranc-Server: Der Entwickler erhält, sieht und speichert keine deiner Daten.</li><li>Deine Angebote, Fotos und Einstellungen bleiben auf deinem Handy.</li><li>Informationen gehen nur dann an andere Dienste (Whatnot, ImgBB, eBay, Anthropic), wenn du die jeweilige Funktion nutzt, mit deinen eigenen Schlüsseln.</li><li>Keine Werbung, keine Nutzungsanalyse, kein Verkauf von Daten.</li></ul>
+<h2>Was auf deinem Handy gespeichert wird</h2>
+<ul><li>Deine Angebote: Titel, Beschreibung, Preis, Menge, Zustand, Lagerort, Notizen und Fotos der Karten.</li><li>Deine Verkäufe und Statistiken aus deinem Whatnot-Konto: Beträge, Daten und Titel der verkauften Artikel. Namen oder Adressen von Käufern werden nicht gespeichert.</li><li>Deine Einstellungen (Sprache, Währung, Standardwerte, Vorlagen).</li><li>Deine Zugangsschlüssel (Whatnot, ImgBB, eBay, Anthropic), verschlüsselt mit einem vom Handy geschützten Schlüssel (Android Keystore). Sie werden nur an den Dienst gesendet, zu dem sie gehören.</li></ul>
+<p>Diese Daten liegen im privaten Speicher der App. Die automatische Android-Sicherung ist für CoupFranc deaktiviert: Ohne deine Anweisung wird nichts in eine Cloud kopiert.</p>
+<h2>Kamera und Fotos</h2>
+<p>Die Kamera wird nur verwendet, wenn du auf die Taste tippst, um eine Karte zu fotografieren. Du kannst auch ein Bild aus deiner Galerie wählen: Nur das gewählte Bild wird gelesen. Das automatische Zuschneiden nutzt den Dokumentenscanner der Google Play-Dienste, der auf dem Handy läuft.</p>
+<p>Standardmäßig wird der Text der Karte (Spieler, Nummer, Serie…) direkt auf dem Handy mit Google ML Kit gelesen, ohne das Foto ins Internet zu senden.</p>
+<h2>Was an andere Dienste gesendet wird, und wann</h2>
+<ul><li>Whatnot (Verkaufsplattform): Wenn du ein Angebot sendest, überträgt die App Titel, Beschreibung, Preis, Menge, Kategorie und Fotolinks an dein Verkäuferkonto. Sie liest auch deine Produkte und Bestellungen für Abgleich und Statistiken. Für diese Daten gilt die Datenschutzerklärung von Whatnot.</li><li>ImgBB (Bild-Hosting): Um Fotos an ein Whatnot-Angebot anzuhängen, werden sie in dein ImgBB-Konto hochgeladen, das einen öffentlichen Link erstellt. Jeder mit dem Link kann das Foto sehen. Die Bilder bleiben bei ImgBB, bis du sie in deinem ImgBB-Konto löschst.</li><li>eBay: Für einen Preisvorschlag sendet die App nur Suchbegriffe an eBay (zum Beispiel Spielername, Serie und Kartennummer). Es werden keine Fotos und keine persönlichen Informationen gesendet.</li><li>Anthropic (Claude), optional: Nur wenn du das Lesen „Mit Claude“ wählst und deinen eigenen Schlüssel eingibst, wird das Kartenfoto an Anthropic gesendet, um den Text zu lesen. Sonst wird nichts an Anthropic gesendet.</li><li>Google: Texterkennung (ML Kit) und Dokumentenscanner laufen auf dem Handy. Google kann nach eigenen Regeln anonyme technische Informationen über die Funktion dieser Komponenten erheben.</li></ul>
+<p>Die gesamte Kommunikation läuft über verschlüsselte Verbindungen (HTTPS).</p>
+<h2>Teilen, Export und Sicherung</h2>
+<p>Wenn du „Teilen“ nutzt, wählst du selbst die App, die das Angebot erhält. Wenn du deine Angebote exportierst (CSV-Datei) oder sicherst, wird die Datei dort gespeichert, wo du es wählst (Handy, Google Drive…). CoupFranc sendet sie nirgendwo anders hin.</p>
+<h2>Benachrichtigungen und Sperre</h2>
+<ul><li>Erinnerungen sind Benachrichtigungen, die auf dem Handy erstellt werden. Kein Server schickt dir Nachrichten.</li><li>Die optionale Sperre per Fingerabdruck, Gesicht oder PIN wird von Android verwaltet. CoupFranc erhält nie deinen Fingerabdruck, dein Gesicht oder deine PIN, sondern erfährt nur, ob das Entsperren geklappt hat.</li></ul>
+<h2>Speicherdauer und Löschung</h2>
+<ul><li>Du kannst ein Angebot oder einen Schlüssel jederzeit in der App löschen.</li><li>Wenn du CoupFranc deinstallierst oder in den Android-Einstellungen „Daten löschen“ wählst, wird alles gelöscht, was die App auf dem Handy gespeichert hat.</li><li>Daten, die bereits an Whatnot, ImgBB, eBay oder Anthropic gesendet wurden, löschst du in deinem Konto bei diesen Diensten, nach deren Regeln.</li><li>Da der Entwickler keine deiner Daten besitzt, gibt es beim Entwickler nichts aufzubewahren oder zu löschen.</li></ul>
+<h2>Kinder</h2>
+<p>CoupFranc richtet sich an erwachsene Verkäufer (Whatnot verlangt ein Mindestalter von 18 Jahren zum Verkaufen). Die App ist nicht für Kinder bestimmt und erhebt wissentlich keine Daten über sie.</p>
+<h2>Deine Rechte</h2>
+<p>Du behältst die volle Kontrolle über deine Daten auf dem Handy. Für Daten bei Whatnot, ImgBB, eBay oder Anthropic kannst du deine Rechte (Auskunft, Berichtigung, Löschung) direkt bei diesen Diensten ausüben. Bei Fragen zu dieser Seite schreib dem Entwickler.</p>
+<h2>Änderungen</h2>
+<p>Wenn die App ändert, wie sie deine Daten nutzt, wird diese Seite aktualisiert und ihr Datum geändert.</p>
+<h2>Kontakt</h2>
+<p>Julien, Entwickler von CoupFranc: <a href="mailto:j.soulery@gmail.com">j.soulery@gmail.com</a></p>
+</section>
+<section id="es" lang="es" class="pol">
+<h1>Política de privacidad de CoupFranc</h1>
+<p class="upd">Última actualización: 13 de diciembre de 2026</p>
+<p>CoupFranc es una aplicación Android (fr.julien.coupfranc) que ayuda a crear anuncios de venta de cartas coleccionables a partir de una foto y a enviarlos a Whatnot. La desarrolla Julien, un desarrollador independiente. Esta página explica de forma sencilla qué información usa la aplicación, adónde va y cómo borrarla.</p>
+<h2>En resumen</h2>
+<ul><li>No hay cuenta CoupFranc ni servidor CoupFranc: el desarrollador no recibe, no ve y no guarda ninguno de tus datos.</li><li>Tus anuncios, fotos y ajustes se quedan en tu teléfono.</li><li>La información solo se envía a otros servicios (Whatnot, ImgBB, eBay, Anthropic) cuando usas la función correspondiente, con tus propias claves.</li><li>Sin publicidad, sin herramientas de medición de audiencia, sin venta de datos.</li></ul>
+<h2>Lo que se guarda en tu teléfono</h2>
+<ul><li>Tus anuncios: título, descripción, precio, cantidad, estado, lugar de almacenamiento, notas y fotos de las cartas.</li><li>Tus ventas y estadísticas obtenidas de tu cuenta de Whatnot: importes, fechas y títulos de los artículos vendidos. No se guarda ningún nombre ni dirección de comprador.</li><li>Tus ajustes (idioma, moneda, valores por defecto, plantillas).</li><li>Tus claves de acceso (Whatnot, ImgBB, eBay, Anthropic), cifradas con una clave protegida por el teléfono (Android Keystore). Solo se envían al servicio al que pertenecen.</li></ul>
+<p>Estos datos se guardan en el espacio privado de la aplicación. La copia de seguridad automática de Android está desactivada para CoupFranc: no se copia nada en la nube sin que lo pidas.</p>
+<h2>Cámara y fotos</h2>
+<p>La cámara solo se usa cuando pulsas el botón para fotografiar una carta. También puedes elegir una imagen de tu galería: solo se lee la imagen elegida. El recorte automático usa el escáner de documentos de los servicios de Google Play, que funciona en el teléfono.</p>
+<p>Por defecto, el texto de la carta (jugador, número, colección…) se lee directamente en el teléfono con Google ML Kit, sin enviar la foto por Internet.</p>
+<h2>Lo que se envía a otros servicios, y cuándo</h2>
+<ul><li>Whatnot (plataforma de venta): cuando envías un anuncio, la aplicación transmite su título, descripción, precio, cantidad, categoría y los enlaces de sus fotos a tu cuenta de vendedor. También lee tus productos y pedidos para la sincronización y las estadísticas. Estos datos están sujetos a la política de privacidad de Whatnot.</li><li>ImgBB (alojamiento de imágenes): para adjuntar fotos a un anuncio de Whatnot, las fotos se suben a tu cuenta de ImgBB, que crea un enlace público. Cualquiera que tenga el enlace puede ver la foto. Las imágenes se quedan en ImgBB hasta que las borres desde tu cuenta de ImgBB.</li><li>eBay: para sugerir un precio, la aplicación solo envía a eBay palabras de búsqueda (por ejemplo, el nombre del jugador, la colección y el número de la carta). No se envía ninguna foto ni información personal.</li><li>Anthropic (Claude), opcional: solo si eliges la lectura «Con Claude» e introduces tu propia clave, la foto de la carta se envía a Anthropic para leer su texto. Si no, no se envía nada a Anthropic.</li><li>Google: la lectura de texto (ML Kit) y el escáner de documentos funcionan en el teléfono. Google puede recopilar información técnica anónima sobre el funcionamiento de estos componentes, según sus propias normas.</li></ul>
+<p>Todas las comunicaciones usan conexiones cifradas (HTTPS).</p>
+<h2>Compartir, exportar y copia de seguridad</h2>
+<p>Cuando usas «Compartir», eliges tú la aplicación que recibe el anuncio. Cuando exportas (archivo CSV) o haces una copia de tus anuncios, el archivo se guarda donde tú elijas (teléfono, Google Drive…). CoupFranc no lo envía a ningún otro sitio.</p>
+<h2>Notificaciones y bloqueo</h2>
+<ul><li>Los recordatorios son notificaciones creadas en el teléfono. Ningún servidor te envía mensajes.</li><li>El bloqueo opcional por huella, rostro o PIN lo gestiona Android. CoupFranc nunca recibe tu huella, tu rostro ni tu PIN: solo sabe si el desbloqueo ha funcionado.</li></ul>
+<h2>Conservación y eliminación</h2>
+<ul><li>Puedes borrar un anuncio o una clave en cualquier momento en la aplicación.</li><li>Desinstalar CoupFranc, o usar «Borrar datos» en los ajustes de Android, elimina todo lo que la aplicación guardó en el teléfono.</li><li>Los datos ya enviados a Whatnot, ImgBB, eBay o Anthropic se borran desde tu cuenta en esos servicios, según sus propias normas.</li><li>Como el desarrollador no tiene ninguno de tus datos, no hay nada que conservar ni borrar por su parte.</li></ul>
+<h2>Menores</h2>
+<p>CoupFranc está pensada para vendedores adultos (Whatnot exige tener al menos 18 años para vender). La aplicación no está dirigida a menores y no recopila a sabiendas datos sobre ellos.</p>
+<h2>Tus derechos</h2>
+<p>Mantienes el control total de tus datos en el teléfono. Para los datos confiados a Whatnot, ImgBB, eBay o Anthropic, puedes ejercer tus derechos (acceso, rectificación, supresión) directamente ante esos servicios. Para cualquier pregunta sobre esta página, escribe al desarrollador.</p>
+<h2>Cambios</h2>
+<p>Si la aplicación cambia la forma en que usa tus datos, esta página se actualizará y se cambiará su fecha.</p>
+<h2>Contacto</h2>
+<p>Julien, desarrollador de CoupFranc: <a href="mailto:j.soulery@gmail.com">j.soulery@gmail.com</a></p>
+</section>
+<section id="it" lang="it" class="pol">
+<h1>Informativa sulla privacy di CoupFranc</h1>
+<p class="upd">Ultimo aggiornamento: 13 dicembre 2026</p>
+<p>CoupFranc è un&#x27;app Android (fr.julien.coupfranc) che aiuta a creare annunci di vendita di carte collezionabili a partire da una foto e a inviarli su Whatnot. È sviluppata da Julien, uno sviluppatore indipendente. Questa pagina spiega in modo semplice quali informazioni usa l&#x27;app, dove vanno e come cancellarle.</p>
+<h2>In breve</h2>
+<ul><li>Nessun account CoupFranc e nessun server CoupFranc: lo sviluppatore non riceve, non vede e non conserva nessuno dei tuoi dati.</li><li>I tuoi annunci, le foto e le impostazioni restano sul tuo telefono.</li><li>Le informazioni vengono inviate ad altri servizi (Whatnot, ImgBB, eBay, Anthropic) solo quando usi la funzione corrispondente, con le tue chiavi.</li><li>Nessuna pubblicità, nessuno strumento di analisi, nessuna vendita di dati.</li></ul>
+<h2>Cosa viene salvato sul telefono</h2>
+<ul><li>I tuoi annunci: titolo, descrizione, prezzo, quantità, condizione, luogo di conservazione, note e foto delle carte.</li><li>Le tue vendite e statistiche recuperate dal tuo account Whatnot: importi, date e titoli degli articoli venduti. Non viene salvato alcun nome o indirizzo di acquirenti.</li><li>Le tue impostazioni (lingua, valuta, valori predefiniti, modelli).</li><li>Le tue chiavi di accesso (Whatnot, ImgBB, eBay, Anthropic), cifrate con una chiave protetta dal telefono (Android Keystore). Vengono inviate solo al servizio a cui appartengono.</li></ul>
+<p>Questi dati sono conservati nello spazio privato dell&#x27;app. Il backup automatico di Android è disattivato per CoupFranc: nulla viene copiato nel cloud senza che tu lo chieda.</p>
+<h2>Fotocamera e foto</h2>
+<p>La fotocamera viene usata solo quando tocchi il pulsante per fotografare una carta. Puoi anche scegliere un&#x27;immagine dalla galleria: viene letta solo l&#x27;immagine scelta. Il ritaglio automatico usa lo scanner di documenti dei servizi Google Play, che funziona sul telefono.</p>
+<p>Per impostazione predefinita, il testo della carta (giocatore, numero, serie…) viene letto direttamente sul telefono con Google ML Kit, senza inviare la foto su Internet.</p>
+<h2>Cosa viene inviato ad altri servizi, e quando</h2>
+<ul><li>Whatnot (piattaforma di vendita): quando invii un annuncio, l&#x27;app trasmette titolo, descrizione, prezzo, quantità, categoria e link delle foto al tuo account venditore. Legge anche i tuoi prodotti e ordini per la sincronizzazione e le statistiche. Questi dati sono soggetti all&#x27;informativa sulla privacy di Whatnot.</li><li>ImgBB (hosting di immagini): per allegare foto a un annuncio Whatnot, le foto vengono caricate sul tuo account ImgBB, che crea un link pubblico. Chiunque abbia il link può vedere la foto. Le immagini restano su ImgBB finché non le elimini dal tuo account ImgBB.</li><li>eBay: per suggerire un prezzo, l&#x27;app invia a eBay solo parole di ricerca (ad esempio il nome del giocatore, la serie e il numero della carta). Non vengono inviate foto né informazioni personali.</li><li>Anthropic (Claude), facoltativo: solo se scegli la lettura «Con Claude» e inserisci la tua chiave, la foto della carta viene inviata ad Anthropic per leggerne il testo. Altrimenti nulla viene inviato ad Anthropic.</li><li>Google: la lettura del testo (ML Kit) e lo scanner di documenti funzionano sul telefono. Google può raccogliere informazioni tecniche anonime sul funzionamento di questi componenti, secondo le proprie regole.</li></ul>
+<p>Tutte le comunicazioni usano connessioni cifrate (HTTPS).</p>
+<h2>Condivisione, esportazione e backup</h2>
+<p>Quando usi «Condividi», scegli tu l&#x27;app che riceve l&#x27;annuncio. Quando esporti (file CSV) o salvi i tuoi annunci, il file viene registrato dove scegli tu (telefono, Google Drive…). CoupFranc non lo invia da nessun&#x27;altra parte.</p>
+<h2>Notifiche e blocco</h2>
+<ul><li>I promemoria sono notifiche create sul telefono. Nessun server ti invia messaggi.</li><li>Il blocco facoltativo con impronta, volto o PIN è gestito da Android. CoupFranc non riceve mai la tua impronta, il tuo volto o il tuo PIN: sa solo se lo sblocco è riuscito.</li></ul>
+<h2>Conservazione e cancellazione</h2>
+<ul><li>Puoi eliminare un annuncio o una chiave in qualsiasi momento nell&#x27;app.</li><li>Disinstallare CoupFranc, o usare «Cancella dati» nelle impostazioni Android, cancella tutto ciò che l&#x27;app ha salvato sul telefono.</li><li>I dati già inviati a Whatnot, ImgBB, eBay o Anthropic si eliminano dal tuo account presso quei servizi, secondo le loro regole.</li><li>Poiché lo sviluppatore non possiede nessuno dei tuoi dati, non ha nulla da conservare o cancellare.</li></ul>
+<h2>Minori</h2>
+<p>CoupFranc è pensata per venditori adulti (Whatnot richiede almeno 18 anni per vendere). L&#x27;app non è destinata ai minori e non raccoglie consapevolmente dati che li riguardano.</p>
+<h2>I tuoi diritti</h2>
+<p>Mantieni il pieno controllo dei tuoi dati sul telefono. Per i dati affidati a Whatnot, ImgBB, eBay o Anthropic, puoi esercitare i tuoi diritti (accesso, rettifica, cancellazione) direttamente presso questi servizi. Per qualsiasi domanda su questa pagina, scrivi allo sviluppatore.</p>
+<h2>Modifiche</h2>
+<p>Se l&#x27;app cambia il modo in cui usa i tuoi dati, questa pagina verrà aggiornata e la sua data modificata.</p>
+<h2>Contatto</h2>
+<p>Julien, sviluppatore di CoupFranc: <a href="mailto:j.soulery@gmail.com">j.soulery@gmail.com</a></p>
+</section>
+<section id="nl" lang="nl" class="pol">
+<h1>Privacybeleid van CoupFranc</h1>
+<p class="upd">Laatst bijgewerkt: 13 december 2026</p>
+<p>CoupFranc is een Android-app (fr.julien.coupfranc) die helpt om vanaf een foto verkoopadvertenties voor verzamelkaarten te maken en die naar Whatnot te sturen. De app wordt ontwikkeld door Julien, een onafhankelijke ontwikkelaar. Deze pagina legt eenvoudig uit welke informatie de app gebruikt, waar die naartoe gaat en hoe je die wist.</p>
+<h2>In het kort</h2>
+<ul><li>Geen CoupFranc-account en geen CoupFranc-server: de ontwikkelaar ontvangt, ziet en bewaart geen enkel gegeven van jou.</li><li>Je advertenties, foto&#x27;s en instellingen blijven op je telefoon.</li><li>Informatie gaat alleen naar andere diensten (Whatnot, ImgBB, eBay, Anthropic) als je de bijbehorende functie gebruikt, met je eigen sleutels.</li><li>Geen reclame, geen analysetools, geen verkoop van gegevens.</li></ul>
+<h2>Wat er op je telefoon wordt opgeslagen</h2>
+<ul><li>Je advertenties: titel, beschrijving, prijs, aantal, staat, opslagplaats, notities en foto&#x27;s van de kaarten.</li><li>Je verkopen en statistieken uit je Whatnot-account: bedragen, datums en titels van verkochte artikelen. Er worden geen namen of adressen van kopers opgeslagen.</li><li>Je instellingen (taal, valuta, standaardwaarden, sjablonen).</li><li>Je toegangssleutels (Whatnot, ImgBB, eBay, Anthropic), versleuteld met een sleutel die door de telefoon wordt beschermd (Android Keystore). Ze worden alleen naar de dienst gestuurd waar ze bij horen.</li></ul>
+<p>Deze gegevens staan in de privéopslag van de app. De automatische back-up van Android staat uit voor CoupFranc: er wordt niets naar een cloud gekopieerd zonder dat je erom vraagt.</p>
+<h2>Camera en foto&#x27;s</h2>
+<p>De camera wordt alleen gebruikt als je op de knop tikt om een kaart te fotograferen. Je kunt ook een afbeelding uit je galerij kiezen: alleen de gekozen afbeelding wordt gelezen. Automatisch bijsnijden gebruikt de documentscanner van Google Play-services, die op de telefoon werkt.</p>
+<p>Standaard wordt de tekst op de kaart (speler, nummer, serie…) direct op de telefoon gelezen met Google ML Kit, zonder de foto via internet te versturen.</p>
+<h2>Wat er naar andere diensten gaat, en wanneer</h2>
+<ul><li>Whatnot (verkoopplatform): als je een advertentie verstuurt, stuurt de app de titel, beschrijving, prijs, het aantal, de categorie en de fotolinks naar je verkopersaccount. De app leest ook je producten en bestellingen voor synchronisatie en statistieken. Op deze gegevens is het privacybeleid van Whatnot van toepassing.</li><li>ImgBB (afbeeldingshosting): om foto&#x27;s aan een Whatnot-advertentie toe te voegen, worden ze geüpload naar je ImgBB-account, dat een openbare link maakt. Iedereen met de link kan de foto zien. De afbeeldingen blijven op ImgBB tot je ze verwijdert in je ImgBB-account.</li><li>eBay: om een prijs voor te stellen, stuurt de app alleen zoekwoorden naar eBay (bijvoorbeeld de naam van de speler, de serie en het kaartnummer). Er worden geen foto&#x27;s of persoonlijke gegevens verstuurd.</li><li>Anthropic (Claude), optioneel: alleen als je kiest voor lezen „Met Claude” en je eigen sleutel invoert, wordt de foto van de kaart naar Anthropic gestuurd om de tekst te lezen. Anders gaat er niets naar Anthropic.</li><li>Google: tekstherkenning (ML Kit) en de documentscanner werken op de telefoon. Google kan volgens zijn eigen regels anonieme technische informatie verzamelen over de werking van deze onderdelen.</li></ul>
+<p>Alle communicatie verloopt via versleutelde verbindingen (HTTPS).</p>
+<h2>Delen, exporteren en back-up</h2>
+<p>Als je „Delen” gebruikt, kies je zelf de app die de advertentie ontvangt. Als je je advertenties exporteert (CSV-bestand) of een back-up maakt, wordt het bestand opgeslagen waar jij kiest (telefoon, Google Drive…). CoupFranc stuurt het nergens anders naartoe.</p>
+<h2>Meldingen en vergrendeling</h2>
+<ul><li>Herinneringen zijn meldingen die op de telefoon worden gemaakt. Geen enkele server stuurt je berichten.</li><li>De optionele vergrendeling met vingerafdruk, gezicht of pincode wordt door Android beheerd. CoupFranc ontvangt nooit je vingerafdruk, gezicht of pincode: de app weet alleen of het ontgrendelen gelukt is.</li></ul>
+<h2>Bewaartermijn en verwijdering</h2>
+<ul><li>Je kunt een advertentie of sleutel op elk moment in de app verwijderen.</li><li>CoupFranc verwijderen, of „Gegevens wissen” gebruiken in de Android-instellingen, wist alles wat de app op de telefoon heeft opgeslagen.</li><li>Gegevens die al naar Whatnot, ImgBB, eBay of Anthropic zijn gestuurd, verwijder je via je account bij die diensten, volgens hun eigen regels.</li><li>Omdat de ontwikkelaar geen gegevens van jou heeft, valt er bij de ontwikkelaar niets te bewaren of te wissen.</li></ul>
+<h2>Kinderen</h2>
+<p>CoupFranc is bedoeld voor volwassen verkopers (Whatnot vereist dat verkopers minstens 18 jaar zijn). De app is niet gericht op kinderen en verzamelt niet bewust gegevens over hen.</p>
+<h2>Je rechten</h2>
+<p>Je houdt volledige controle over je gegevens op de telefoon. Voor gegevens bij Whatnot, ImgBB, eBay of Anthropic kun je je rechten (inzage, correctie, verwijdering) rechtstreeks bij die diensten uitoefenen. Voor vragen over deze pagina kun je de ontwikkelaar mailen.</p>
+<h2>Wijzigingen</h2>
+<p>Als de app verandert hoe ze je gegevens gebruikt, wordt deze pagina bijgewerkt en de datum aangepast.</p>
+<h2>Contact</h2>
+<p>Julien, ontwikkelaar van CoupFranc: <a href="mailto:j.soulery@gmail.com">j.soulery@gmail.com</a></p>
+</section>
+</main>
+<footer>CoupFranc · fr.julien.coupfranc</footer>
+<script>
+(function(){
+  var codes=['en', 'fr', 'de', 'es', 'it', 'nl'];
+  document.documentElement.className='js';
+  function show(c){
+    if(codes.indexOf(c)<0)c='en';
+    document.querySelectorAll('.pol').forEach(function(s){s.classList.toggle('on',s.id===c)});
+    document.querySelectorAll('.lang').forEach(function(a){a.classList.toggle('on',a.dataset.l===c)});
+    document.documentElement.lang=c;
+  }
+  function pick(){
+    var h=location.hash.replace('#','');
+    var q=(new URLSearchParams(location.search)).get('lang');
+    var n=(navigator.language||'en').slice(0,2).toLowerCase();
+    show(h||q||n);
+  }
+  window.addEventListener('hashchange',pick);
+  pick();
+})();
+</script>
+</body>
+</html>
